@@ -31,7 +31,16 @@ export default function RootLayout({
       >
         <main className="pt-20">{children}</main>
 
-        <footer className="py-10 max-w-97.5 sm:max-w-155 mx-auto">
+        <footer className="pb-10 pt-5 mt-5 max-w-97.5 sm:max-w-155 flex gap-2 mx-auto border-t-2 border-dashed border-neutral-400">
+          <div className="flex text-xs font-montserrat">
+            <div className="rounded-sm border border-pink-500 bg-pink-50/40 py-1 px-2">
+              <p>
+                Design Polished By :{" "}
+                <span className="text-pink-800 font-bold">Min</span>
+              </p>
+            </div>
+          </div>
+
           <div className="flex text-xs font-montserrat">
             <div className="rounded-sm border border-emerald-500 bg-emerald-50/40 py-1 px-2">
               <p>
